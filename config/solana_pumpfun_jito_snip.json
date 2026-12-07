@@ -1,0 +1,7 @@
+{
+  "package": "solana-pumpfun-jito-sniper",
+  "target": "Solana Pump.fun & Raydium Jito Block-0 Sniper",
+  "version": "v3.4.0",
+  "arch": "x86_64",
+  "salt": "de5d70"
+}
