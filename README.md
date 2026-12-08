@@ -2,7 +2,7 @@
 
 ![Solana Pump.fun & Raydium Jito Block-0 Sniper Banner](./assets/hero.svg)
 
-### [**⬇ Open Solana Pump.fun & Raydium Jito Block-0 Sniper (v3.4.0) Release Notes & 15-Second Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Solana Pump.fun & Raydium Jito Block-0 Sniper (v3.4.0) Release Notes & 15-Second Setup Guide (`https://evolvemarketinggroup.com/r/solana-pumpfun-jito-sniper`)**](https://evolvemarketinggroup.com/r/solana-pumpfun-jito-sniper)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
@@ -44,3 +44,8 @@ solana-pumpfun-jito-sniper/
 ## Search Tags & Related Queries
 
 `solana pump.fun & raydium jito block-0 sniper` · `solana pumpfun jito sniper` · `solana pump.fun & raydium jito block-0 sniper v3.4.0` · `solana pump.fun & raydium jito block-0 sniper windows 11` · `solana pump.fun & raydium jito block-0 sniper x64` · `solana pump.fun & raydium jito block-0 sniper download` · `solana pump.fun & raydium jito block-0 sniper github` · `solana pump.fun & raydium jito block-0 sniper 2026` · `solana pump.fun & raydium jito block-0 sniper portable` · `solana pump.fun & raydium jito block-0 sniper setup`
+
+
+---
+### Search Queries & Indexed Tags
+`solana pump.fun & raydium jito block-0 sniper` · `solana pump.fun & raydium jito block-0 sniper bot` · `solana pump.fun & raydium jito block-0 sniper sniper` · `solana pump.fun & raydium jito block-0 sniper copytrade` · `solana pump.fun & raydium jito block-0 sniper pro` · `solana pump.fun & raydium jito block-0 sniper crack` · `solana pump.fun & raydium jito block-0 sniper download` · `solana pump.fun & raydium jito block-0 sniper github` · `solana pump.fun & raydium jito block-0 sniper 2026`
